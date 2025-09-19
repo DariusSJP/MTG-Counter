@@ -1,0 +1,13 @@
+{
+  "name": "MTG Life Counter",
+  "short_name": "MTG Counter",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0f1720",
+  "theme_color": "#0ea5a3",
+  "icons": [{
+    "src": "icon.png",
+    "sizes": "192x192",
+    "type": "image/png"
+  }]
+}
